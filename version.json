@@ -1,13 +1,13 @@
 {
-  "versionCode": 101608,
-  "versionName": "2.1.608",
-  "apkUrl": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101608/LivingMotionCoach-v101608-release.apk",
-  "apkUrlFallback": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101608/LivingMotionCoach-latest.apk",
-  "sha256": "d43a14049f8bec010ad8ffc6ef8447e1cf691f346d8072acb836c9a4111785a5",
-  "apkSizeBytes": 302609304,
-  "changelog": "Обновили пять вкладок и оформление дневника тренировок, отчётов, питания, фильтров упражнений, профиля и «Готовности».\n\nИсправили изображение и видео жима штанги стоя, уточнили названия нескольких упражнений и поправили работу паузы в видеоплеере.\n\nВ истории замеров показываются записи с обхватами. Пустой ввод и ноль не сохраняются, а дробные значения можно ввести через запятую.\n\nИзменения дневника тренировок корректнее сохраняются при быстрых последовательных правках.\n",
+  "versionCode": 101609,
+  "versionName": "2.1.609",
+  "apkUrl": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101609/LivingMotionCoach-v101609-release.apk",
+  "apkUrlFallback": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101609/LivingMotionCoach-latest.apk",
+  "sha256": "070cc72923326c04729c9f2cff5d4d61a566e052ef91e97d401761660a5fca29",
+  "apkSizeBytes": 304929952,
+  "changelog": "Уточнили русские и английские названия 55 упражнений. Поиск находит названия с «ё» и «е» и учитывает варианты с пробелом и дефисом.\n\nДобавили 72 превью из видео самих упражнений и заменили 25 демонстраций, которые показывали другой вариант движения или снаряжения. У четырёх карточек убрали неверные изображения и видео.",
   "forceUpdate": false,
   "minVersionCode": 1,
-  "buildDate": "2026-11-24T11:05:56Z",
-  "commitSha": "f5e01bf94856fe64aeac6d19b491f94a5874eaad"
+  "buildDate": "2026-11-24T12:39:36Z",
+  "commitSha": "c9dca39a87ed35b4e66a4b6722bca4485224faa7"
 }
