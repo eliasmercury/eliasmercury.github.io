@@ -1,4 +1,8 @@
 {
+  "_barbell-seating-BwHGUpm9.js": {
+    "file": "_next/static/chunks/barbell-seating-BwHGUpm9.js",
+    "name": "barbell-seating"
+  },
   "_framework-BgSIrAUN.js": {
     "file": "_next/static/chunks/framework-BgSIrAUN.js",
     "name": "framework",
@@ -6,97 +10,198 @@
       "_rolldown-runtime-C60lm6uB.js"
     ]
   },
-  "_recorded-phone-BmKkT-Z9.js": {
-    "file": "_next/static/chunks/recorded-phone-BmKkT-Z9.js",
-    "name": "recorded-phone",
+  "_install-platform-DitwqMh9.js": {
+    "file": "_next/static/chunks/install-platform-DitwqMh9.js",
+    "name": "install-platform"
+  },
+  "_meal-data-DcKSCvOW.js": {
+    "file": "_next/static/chunks/meal-data-DcKSCvOW.js",
+    "name": "meal-data"
+  },
+  "_meal-fallback-layout-D8aHFWz1.js": {
+    "file": "_next/static/chunks/meal-fallback-layout-D8aHFWz1.js",
+    "name": "meal-fallback-layout",
     "imports": [
-      "_rolldown-runtime-C60lm6uB.js",
       "_framework-BgSIrAUN.js"
     ],
     "css": [
-      "_next/static/css/recorded-phone.IThxVecf.css"
+      "_next/static/css/meal-fallback-layout.B-zu3JGf.css"
     ]
   },
-  "_recorded-phone.IThxVecf.css": {
-    "file": "_next/static/css/recorded-phone.IThxVecf.css",
-    "src": "_recorded-phone.IThxVecf.css"
+  "_meal-fallback-layout.B-zu3JGf.css": {
+    "file": "_next/static/css/meal-fallback-layout.B-zu3JGf.css",
+    "src": "_meal-fallback-layout.B-zu3JGf.css"
+  },
+  "_meal-pile-Rk8vVi5C.js": {
+    "file": "_next/static/chunks/meal-pile-Rk8vVi5C.js",
+    "name": "meal-pile",
+    "imports": [
+      "_meal-data-DcKSCvOW.js",
+      "_three.module-Dcdsawok.js"
+    ]
   },
   "_rolldown-runtime-C60lm6uB.js": {
     "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
     "name": "rolldown-runtime"
   },
-  "_slide-gesture-C3Lq6E1z.js": {
-    "file": "_next/static/chunks/slide-gesture-C3Lq6E1z.js",
-    "name": "slide-gesture"
+  "_sphere-rotation-BlcqS3LC.js": {
+    "file": "_next/static/chunks/sphere-rotation-BlcqS3LC.js",
+    "name": "sphere-rotation"
   },
-  "_version-Dpg7nCVA.js": {
-    "file": "_next/static/chunks/version-Dpg7nCVA.js",
-    "name": "version",
+  "_studio-environment-C4I2Dxed.js": {
+    "file": "_next/static/chunks/studio-environment-C4I2Dxed.js",
+    "name": "studio-environment",
     "imports": [
-      "_rolldown-runtime-C60lm6uB.js",
-      "_framework-BgSIrAUN.js"
+      "_three.module-Dcdsawok.js"
     ]
   },
-  "app/balanced-landing.tsx": {
-    "file": "_next/static/chunks/balanced-landing-DomiAoDv.js",
-    "name": "balanced-landing",
-    "src": "app/balanced-landing.tsx",
-    "isDynamicEntry": true,
+  "_support-shell-Dg06xsM9.js": {
+    "file": "_next/static/chunks/support-shell-Dg06xsM9.js",
+    "name": "support-shell",
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-Dpg7nCVA.js",
-      "_recorded-phone-BmKkT-Z9.js",
-      "_slide-gesture-C3Lq6E1z.js",
+      "_version-D8HoKHNx.js",
       "_framework-BgSIrAUN.js"
     ],
     "css": [
-      "_next/static/css/balanced-landing.BdHzaZVa.css"
+      "_next/static/css/support-shell.B7Sa-rcF.css"
+    ]
+  },
+  "_support-shell.B7Sa-rcF.css": {
+    "file": "_next/static/css/support-shell.B7Sa-rcF.css",
+    "src": "_support-shell.B7Sa-rcF.css"
+  },
+  "_three.module-Dcdsawok.js": {
+    "file": "_next/static/chunks/three.module-Dcdsawok.js",
+    "name": "three.module"
+  },
+  "_version-D8HoKHNx.js": {
+    "file": "_next/static/chunks/version-D8HoKHNx.js",
+    "name": "version",
+    "imports": [
+      "_framework-BgSIrAUN.js"
     ]
   },
   "app/download/page.tsx": {
-    "file": "_next/static/chunks/page-BnpUl4XJ.js",
+    "file": "_next/static/chunks/page-CGAi35Xu.js",
     "name": "page",
     "src": "app/download/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-Dpg7nCVA.js",
-      "_recorded-phone-BmKkT-Z9.js",
-      "_slide-gesture-C3Lq6E1z.js",
+      "_install-platform-DitwqMh9.js",
+      "_version-D8HoKHNx.js",
+      "_support-shell-Dg06xsM9.js",
       "_framework-BgSIrAUN.js"
-    ],
-    "css": [
-      "_next/static/css/page.CxqpsaxO.css"
     ]
   },
   "app/legal-shell.tsx": {
-    "file": "_next/static/chunks/legal-shell-CrhnRZH1.js",
+    "file": "_next/static/chunks/legal-shell-Do619YN1.js",
     "name": "legal-shell",
     "src": "app/legal-shell.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_rolldown-runtime-C60lm6uB.js",
-      "_version-Dpg7nCVA.js",
+      "_version-D8HoKHNx.js",
+      "_support-shell-Dg06xsM9.js",
       "_framework-BgSIrAUN.js"
     ]
   },
   "app/not-found.tsx": {
-    "file": "_next/static/chunks/not-found-ivsHYN1v.js",
+    "file": "_next/static/chunks/not-found-BCczy8A9.js",
     "name": "not-found",
     "src": "app/not-found.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-Dpg7nCVA.js",
-      "_recorded-phone-BmKkT-Z9.js",
+      "_version-D8HoKHNx.js",
+      "_support-shell-Dg06xsM9.js",
+      "_framework-BgSIrAUN.js"
+    ]
+  },
+  "experience/barbell-scene.js": {
+    "file": "_next/static/chunks/barbell-scene-Clbb8uCe.js",
+    "name": "barbell-scene",
+    "src": "experience/barbell-scene.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_barbell-seating-BwHGUpm9.js",
+      "_studio-environment-C4I2Dxed.js",
+      "_three.module-Dcdsawok.js"
+    ]
+  },
+  "experience/journey.tsx": {
+    "file": "_next/static/chunks/journey-CcYYz2ma.js",
+    "name": "journey",
+    "src": "experience/journey.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "virtual:vinext-app-browser-entry",
+      "_barbell-seating-BwHGUpm9.js",
+      "_install-platform-DitwqMh9.js",
+      "_version-D8HoKHNx.js",
+      "_meal-data-DcKSCvOW.js",
+      "_meal-fallback-layout-D8aHFWz1.js",
+      "_sphere-rotation-BlcqS3LC.js",
       "_framework-BgSIrAUN.js"
     ],
+    "dynamicImports": [
+      "experience/sculpture.js",
+      "experience/barbell-scene.js",
+      "experience/meal-fallback.tsx",
+      "experience/meal-scene.js",
+      "experience/studio-relief.js"
+    ],
     "css": [
-      "_next/static/css/not-found.NgGuSrzD.css"
+      "_next/static/css/journey.B591aFwB.css"
+    ]
+  },
+  "experience/meal-fallback.tsx": {
+    "file": "_next/static/chunks/meal-fallback-Dn6yD7qX.js",
+    "name": "meal-fallback",
+    "src": "experience/meal-fallback.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "_meal-pile-Rk8vVi5C.js",
+      "_meal-data-DcKSCvOW.js",
+      "_meal-fallback-layout-D8aHFWz1.js",
+      "_framework-BgSIrAUN.js"
+    ]
+  },
+  "experience/meal-scene.js": {
+    "file": "_next/static/chunks/meal-scene-BLi0U5Sp.js",
+    "name": "meal-scene",
+    "src": "experience/meal-scene.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_version-D8HoKHNx.js",
+      "_meal-pile-Rk8vVi5C.js",
+      "_meal-data-DcKSCvOW.js",
+      "_studio-environment-C4I2Dxed.js",
+      "_three.module-Dcdsawok.js"
+    ]
+  },
+  "experience/sculpture.js": {
+    "file": "_next/static/chunks/sculpture-CcBJqTeV.js",
+    "name": "sculpture",
+    "src": "experience/sculpture.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_sphere-rotation-BlcqS3LC.js"
+    ]
+  },
+  "experience/studio-relief.js": {
+    "file": "_next/static/chunks/studio-relief-C_jRO5R_.js",
+    "name": "studio-relief",
+    "src": "experience/studio-relief.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_three.module-Dcdsawok.js"
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-D2_CgxG5.js",
+    "file": "_next/static/chunks/layout-segment-context-dsYzAuAl.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -107,7 +212,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-B-fUQpC1.js",
+    "file": "_next/static/chunks/index-CZdhAX1l.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -118,8 +223,8 @@
     "dynamicImports": [
       "virtual:vinext-app-browser-entry",
       "node_modules/vinext/dist/shims/layout-segment-context.js",
+      "experience/journey.tsx",
       "app/download/page.tsx",
-      "app/balanced-landing.tsx",
       "app/not-found.tsx",
       "app/legal-shell.tsx"
     ]
