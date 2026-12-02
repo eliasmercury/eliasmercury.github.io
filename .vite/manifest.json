@@ -1,8 +1,4 @@
 {
-  "_barbell-seating-BwHGUpm9.js": {
-    "file": "_next/static/chunks/barbell-seating-BwHGUpm9.js",
-    "name": "barbell-seating"
-  },
   "_framework-BgSIrAUN.js": {
     "file": "_next/static/chunks/framework-BgSIrAUN.js",
     "name": "framework",
@@ -54,6 +50,10 @@
     "imports": [
       "_three.module-Dcdsawok.js"
     ]
+  },
+  "_studio-framing-CppSaMuf.js": {
+    "file": "_next/static/chunks/studio-framing-CppSaMuf.js",
+    "name": "studio-framing"
   },
   "_support-shell-dKtuQgXz.js": {
     "file": "_next/static/chunks/support-shell-dKtuQgXz.js",
@@ -119,25 +119,25 @@
     ]
   },
   "experience/barbell-scene.js": {
-    "file": "_next/static/chunks/barbell-scene-Clbb8uCe.js",
+    "file": "_next/static/chunks/barbell-scene-BvswlBPp.js",
     "name": "barbell-scene",
     "src": "experience/barbell-scene.js",
     "isDynamicEntry": true,
     "imports": [
-      "_barbell-seating-BwHGUpm9.js",
+      "_studio-framing-CppSaMuf.js",
       "_studio-environment-C4I2Dxed.js",
       "_three.module-Dcdsawok.js"
     ]
   },
   "experience/journey.tsx": {
-    "file": "_next/static/chunks/journey-CCE5x6S4.js",
+    "file": "_next/static/chunks/journey-CMWu39vJ.js",
     "name": "journey",
     "src": "experience/journey.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
       "virtual:vinext-app-browser-entry",
-      "_barbell-seating-BwHGUpm9.js",
+      "_studio-framing-CppSaMuf.js",
       "_install-platform-DitwqMh9.js",
       "_version-D8HoKHNx.js",
       "_meal-data-DcKSCvOW.js",
@@ -153,7 +153,7 @@
       "experience/studio-relief.js"
     ],
     "css": [
-      "_next/static/css/journey.B591aFwB.css"
+      "_next/static/css/journey.D2AJooYk.css"
     ]
   },
   "experience/meal-fallback.tsx": {
@@ -201,7 +201,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-BzCPcvNQ.js",
+    "file": "_next/static/chunks/layout-segment-context-CZVvXFNZ.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -212,7 +212,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-D53vgrhu.js",
+    "file": "_next/static/chunks/index-BmkgWCVo.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
