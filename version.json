@@ -1,13 +1,13 @@
 {
-  "versionCode": 101609,
-  "versionName": "2.1.609",
-  "apkUrl": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101609/LivingMotionCoach-v101609-release.apk",
-  "apkUrlFallback": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101609/LivingMotionCoach-latest.apk",
-  "sha256": "070cc72923326c04729c9f2cff5d4d61a566e052ef91e97d401761660a5fca29",
-  "apkSizeBytes": 304929952,
-  "changelog": "Уточнили русские и английские названия 55 упражнений. Поиск находит названия с «ё» и «е» и учитывает варианты с пробелом и дефисом.\n\nДобавили 72 превью из видео самих упражнений и заменили 25 демонстраций, которые показывали другой вариант движения или снаряжения. У четырёх карточек убрали неверные изображения и видео.",
+  "versionCode": 101611,
+  "versionName": "2.1.611",
+  "apkUrl": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101611/LivingMotionCoach-v101611-release.apk",
+  "apkUrlFallback": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101611/LivingMotionCoach-latest.apk",
+  "sha256": "a2ede9c249fb3da73c369b790b25dd4251e49320c79bb3539b22c1b34202283b",
+  "apkSizeBytes": 304745163,
+  "changelog": "Все функции Android-приложения доступны бесплатно без подписки и пробного периода.\n\nОткрыты упражнения всех уровней, длинные программы, конструктор тренировок, план питания, сравнение упражнений и отчёты за месяц и год.\n",
   "forceUpdate": false,
   "minVersionCode": 1,
-  "buildDate": "2026-11-24T12:39:36Z",
-  "commitSha": "c9dca39a87ed35b4e66a4b6722bca4485224faa7"
+  "buildDate": "2026-12-02T14:58:15Z",
+  "commitSha": "761629ec372dfff4ac148920723c750c34ceadd2"
 }

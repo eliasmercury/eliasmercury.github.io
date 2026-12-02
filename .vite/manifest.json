@@ -6,8 +6,8 @@
       "_rolldown-runtime-C60lm6uB.js"
     ]
   },
-  "_recorded-phone-C1ImO38u.js": {
-    "file": "_next/static/chunks/recorded-phone-C1ImO38u.js",
+  "_recorded-phone-BmKkT-Z9.js": {
+    "file": "_next/static/chunks/recorded-phone-BmKkT-Z9.js",
     "name": "recorded-phone",
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
@@ -29,8 +29,8 @@
     "file": "_next/static/chunks/slide-gesture-C3Lq6E1z.js",
     "name": "slide-gesture"
   },
-  "_version-DBpZgl_o.js": {
-    "file": "_next/static/chunks/version-DBpZgl_o.js",
+  "_version-Dpg7nCVA.js": {
+    "file": "_next/static/chunks/version-Dpg7nCVA.js",
     "name": "version",
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
@@ -38,57 +38,57 @@
     ]
   },
   "app/balanced-landing.tsx": {
-    "file": "_next/static/chunks/balanced-landing-C28UCcAw.js",
+    "file": "_next/static/chunks/balanced-landing-DomiAoDv.js",
     "name": "balanced-landing",
     "src": "app/balanced-landing.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-DBpZgl_o.js",
-      "_recorded-phone-C1ImO38u.js",
+      "_version-Dpg7nCVA.js",
+      "_recorded-phone-BmKkT-Z9.js",
       "_slide-gesture-C3Lq6E1z.js",
       "_framework-BgSIrAUN.js"
     ],
     "css": [
-      "_next/static/css/balanced-landing.kuiWnfl8.css"
+      "_next/static/css/balanced-landing.BdHzaZVa.css"
     ]
   },
   "app/download/page.tsx": {
-    "file": "_next/static/chunks/page-CZ6eSkOf.js",
+    "file": "_next/static/chunks/page-BnpUl4XJ.js",
     "name": "page",
     "src": "app/download/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-DBpZgl_o.js",
-      "_recorded-phone-C1ImO38u.js",
+      "_version-Dpg7nCVA.js",
+      "_recorded-phone-BmKkT-Z9.js",
       "_slide-gesture-C3Lq6E1z.js",
       "_framework-BgSIrAUN.js"
     ],
     "css": [
-      "_next/static/css/page.CnF9SecW.css"
+      "_next/static/css/page.CxqpsaxO.css"
     ]
   },
   "app/legal-shell.tsx": {
-    "file": "_next/static/chunks/legal-shell-CztqB4e2.js",
+    "file": "_next/static/chunks/legal-shell-CrhnRZH1.js",
     "name": "legal-shell",
     "src": "app/legal-shell.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-DBpZgl_o.js",
+      "_version-Dpg7nCVA.js",
       "_framework-BgSIrAUN.js"
     ]
   },
   "app/not-found.tsx": {
-    "file": "_next/static/chunks/not-found-By3MqH40.js",
+    "file": "_next/static/chunks/not-found-ivsHYN1v.js",
     "name": "not-found",
     "src": "app/not-found.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-DBpZgl_o.js",
-      "_recorded-phone-C1ImO38u.js",
+      "_version-Dpg7nCVA.js",
+      "_recorded-phone-BmKkT-Z9.js",
       "_framework-BgSIrAUN.js"
     ],
     "css": [
@@ -96,7 +96,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-CUiolIa3.js",
+    "file": "_next/static/chunks/layout-segment-context-D2_CgxG5.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -107,7 +107,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-xs-rgf9A.js",
+    "file": "_next/static/chunks/index-B-fUQpC1.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
