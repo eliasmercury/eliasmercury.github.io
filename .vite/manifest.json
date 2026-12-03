@@ -130,7 +130,7 @@
     ]
   },
   "experience/journey.tsx": {
-    "file": "_next/static/chunks/journey-QWOZ34wA.js",
+    "file": "_next/static/chunks/journey-CrI7oaWA.js",
     "name": "journey",
     "src": "experience/journey.tsx",
     "isDynamicEntry": true,
@@ -152,7 +152,7 @@
       "experience/meal-scene.js"
     ],
     "css": [
-      "_next/static/css/journey.QfxJVHX3.css"
+      "_next/static/css/journey.-Vfq_Ko8.css"
     ]
   },
   "experience/meal-fallback.tsx": {
@@ -192,7 +192,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-CzA7wtdZ.js",
+    "file": "_next/static/chunks/layout-segment-context-6GbQz_fR.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -203,7 +203,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-B-ACW6iZ.js",
+    "file": "_next/static/chunks/index-BS2InWtl.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
