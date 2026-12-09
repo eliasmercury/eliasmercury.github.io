@@ -1,4 +1,15 @@
 {
+  "D:/Living Motion/website/node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "_next/static/chunks/layout-segment-context-DZIhysnv.js",
+    "name": "layout-segment-context",
+    "src": "D:/Living Motion/website/node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-BgSIrAUN.js"
+    ]
+  },
   "_Plane-D36cbHP2.js": {
     "file": "_next/static/chunks/Plane-D36cbHP2.js",
     "name": "Plane"
@@ -59,12 +70,12 @@
     "file": "_next/static/chunks/studio-framing-DuFaYHAK.js",
     "name": "studio-framing"
   },
-  "_support-shell-DpcHtzHD.js": {
-    "file": "_next/static/chunks/support-shell-DpcHtzHD.js",
+  "_support-shell-CeTBtv93.js": {
+    "file": "_next/static/chunks/support-shell-CeTBtv93.js",
     "name": "support-shell",
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-sLa-dSJ2.js",
+      "_version-hzxJdfYM.js",
       "_framework-BgSIrAUN.js"
     ],
     "css": [
@@ -75,46 +86,46 @@
     "file": "_next/static/css/support-shell.CJHqzAdG.css",
     "src": "_support-shell.CJHqzAdG.css"
   },
-  "_version-sLa-dSJ2.js": {
-    "file": "_next/static/chunks/version-sLa-dSJ2.js",
+  "_version-hzxJdfYM.js": {
+    "file": "_next/static/chunks/version-hzxJdfYM.js",
     "name": "version",
     "imports": [
       "_framework-BgSIrAUN.js"
     ]
   },
   "app/download/page.tsx": {
-    "file": "_next/static/chunks/page-D5xdwi2m.js",
+    "file": "_next/static/chunks/page-CykuUOwD.js",
     "name": "page",
     "src": "app/download/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
       "_install-platform-DR3ZQ3Xg.js",
-      "_version-sLa-dSJ2.js",
-      "_support-shell-DpcHtzHD.js",
+      "_version-hzxJdfYM.js",
+      "_support-shell-CeTBtv93.js",
       "_framework-BgSIrAUN.js"
     ]
   },
   "app/legal-shell.tsx": {
-    "file": "_next/static/chunks/legal-shell-L_ErXSOQ.js",
+    "file": "_next/static/chunks/legal-shell-DkUVgwqH.js",
     "name": "legal-shell",
     "src": "app/legal-shell.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_version-sLa-dSJ2.js",
-      "_support-shell-DpcHtzHD.js",
+      "_version-hzxJdfYM.js",
+      "_support-shell-CeTBtv93.js",
       "_framework-BgSIrAUN.js"
     ]
   },
   "app/not-found.tsx": {
-    "file": "_next/static/chunks/not-found-VWvffMeB.js",
+    "file": "_next/static/chunks/not-found-C65GN3OS.js",
     "name": "not-found",
     "src": "app/not-found.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-sLa-dSJ2.js",
-      "_support-shell-DpcHtzHD.js",
+      "_version-hzxJdfYM.js",
+      "_support-shell-CeTBtv93.js",
       "_framework-BgSIrAUN.js"
     ]
   },
@@ -130,7 +141,7 @@
     ]
   },
   "experience/journey.tsx": {
-    "file": "_next/static/chunks/journey-CUKjq4EW.js",
+    "file": "_next/static/chunks/journey-BMKkVl9a.js",
     "name": "journey",
     "src": "experience/journey.tsx",
     "isDynamicEntry": true,
@@ -139,7 +150,7 @@
       "virtual:vinext-app-browser-entry",
       "_studio-framing-DuFaYHAK.js",
       "_install-platform-DR3ZQ3Xg.js",
-      "_version-sLa-dSJ2.js",
+      "_version-hzxJdfYM.js",
       "_meal-shelf-motion-dzxE3SmX.js",
       "_meal-fallback-layout-DhM6wQTW.js",
       "_sphere-rotation-P_bV_lAz.js",
@@ -152,7 +163,7 @@
       "experience/meal-fallback.tsx"
     ],
     "css": [
-      "_next/static/css/journey.DTeawGSU.css"
+      "_next/static/css/journey.DnbKtKiS.css"
     ]
   },
   "experience/meal-fallback.tsx": {
@@ -169,13 +180,13 @@
     ]
   },
   "experience/meal-scene.js": {
-    "file": "_next/static/chunks/meal-scene-CawHqPku.js",
+    "file": "_next/static/chunks/meal-scene-lA27y48F.js",
     "name": "meal-scene",
     "src": "experience/meal-scene.js",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-sLa-dSJ2.js",
+      "_version-hzxJdfYM.js",
       "_meal-pile-CNvgPcrX.js",
       "_meal-shelf-motion-dzxE3SmX.js",
       "_studio-environment-BcWA5TWV.js",
@@ -191,19 +202,8 @@
       "_sphere-rotation-P_bV_lAz.js"
     ]
   },
-  "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-BWQPzyOu.js",
-    "name": "layout-segment-context",
-    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "_rolldown-runtime-C60lm6uB.js",
-      "virtual:vinext-app-browser-entry",
-      "_framework-BgSIrAUN.js"
-    ]
-  },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-DxEc13oz.js",
+    "file": "_next/static/chunks/index-Cf6H0s-g.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -212,9 +212,9 @@
       "_framework-BgSIrAUN.js"
     ],
     "dynamicImports": [
-      "virtual:vinext-app-browser-entry",
-      "node_modules/vinext/dist/shims/layout-segment-context.js",
       "experience/journey.tsx",
+      "D:/Living Motion/website/node_modules/vinext/dist/shims/layout-segment-context.js",
+      "virtual:vinext-app-browser-entry",
       "app/download/page.tsx",
       "app/not-found.tsx",
       "app/legal-shell.tsx"
