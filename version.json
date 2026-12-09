@@ -1,13 +1,13 @@
 {
-  "versionCode": 101611,
-  "versionName": "2.1.611",
-  "apkUrl": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101611/LivingMotionCoach-v101611-release.apk",
-  "apkUrlFallback": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101611/LivingMotionCoach-latest.apk",
-  "sha256": "a2ede9c249fb3da73c369b790b25dd4251e49320c79bb3539b22c1b34202283b",
-  "apkSizeBytes": 304745163,
-  "changelog": "Все функции Android-приложения доступны бесплатно без подписки и пробного периода.\n\nОткрыты упражнения всех уровней, длинные программы, конструктор тренировок, план питания, сравнение упражнений и отчёты за месяц и год.\n",
+  "versionCode": 101612,
+  "versionName": "2.1.612",
+  "apkUrl": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101612/LivingMotionCoach-v101612-release.apk",
+  "apkUrlFallback": "https://github.com/eliasmercury/living-motion-releases/releases/download/v101612/LivingMotionCoach-latest.apk",
+  "sha256": "fed39a6a8653c38dab03a61d14649be665ea078039f5e06209fd70007249a55a",
+  "apkSizeBytes": 311115032,
+  "changelog": "В разделе «Питание» появилась кнопка «Еда по фото». Приложение анализирует снимок на телефоне и предлагает продукты. Перед сохранением блюда в дневник можно заменить или убрать продукты, добавить недостающие и указать вес каждой порции.\n\nВ «Питании» обновили поиск продуктов на русском и английском и исправили сканирование штрихкодов и QR-кодов с кодом товара.\n\nОбновили кнопки управления тренировкой и обложки программ. Исправили запуск программ и убрали дубли из результатов поиска упражнений.\n\nНа экране «Готовность сегодня» видно, сколько ты спал по дневнику, сколько тренировок было за неделю и сколько времени прошло после последней. Там же можно отметить уровень энергии и болезненность мышц.\n\nУпростили настройки и исправили русские и английские подписи. В английском интерфейсе имена профилей и названия сохранённых тренировок отображаются латиницей.\n",
   "forceUpdate": false,
   "minVersionCode": 1,
-  "buildDate": "2026-12-02T14:58:15Z",
-  "commitSha": "761629ec372dfff4ac148920723c750c34ceadd2"
+  "buildDate": "2026-12-09T16:44:58Z",
+  "commitSha": "3f9655e28ed3b42b7cddfd275329c46343fce158"
 }
