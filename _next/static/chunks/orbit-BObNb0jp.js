@@ -1,0 +1,1 @@
+import{m as e,p as t}from"./install-platform-DR3ZQ3Xg.js";t[1]-t[0],2*Math.PI/e.length;var n=e=>Math.max(0,Math.min(1,e));function r(r){return Math.round(n((r-t[0])/(t.at(-1)-t[0]))*(e.length-1))}export{r as t};
