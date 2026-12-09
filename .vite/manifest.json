@@ -44,8 +44,8 @@
     "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
     "name": "rolldown-runtime"
   },
-  "_sphere-rotation-B9EBfmSi.js": {
-    "file": "_next/static/chunks/sphere-rotation-B9EBfmSi.js",
+  "_sphere-rotation-P_bV_lAz.js": {
+    "file": "_next/static/chunks/sphere-rotation-P_bV_lAz.js",
     "name": "sphere-rotation"
   },
   "_studio-environment-BcWA5TWV.js": {
@@ -130,7 +130,7 @@
     ]
   },
   "experience/journey.tsx": {
-    "file": "_next/static/chunks/journey-CSWbU2Em.js",
+    "file": "_next/static/chunks/journey-4g1Ywwqg.js",
     "name": "journey",
     "src": "experience/journey.tsx",
     "isDynamicEntry": true,
@@ -142,7 +142,7 @@
       "_version-sLa-dSJ2.js",
       "_meal-shelf-motion-dzxE3SmX.js",
       "_meal-fallback-layout-DhM6wQTW.js",
-      "_sphere-rotation-B9EBfmSi.js",
+      "_sphere-rotation-P_bV_lAz.js",
       "_framework-BgSIrAUN.js"
     ],
     "dynamicImports": [
@@ -152,7 +152,7 @@
       "experience/meal-fallback.tsx"
     ],
     "css": [
-      "_next/static/css/journey.6fQ3J3TO.css"
+      "_next/static/css/journey.CgcBljTJ.css"
     ]
   },
   "experience/meal-fallback.tsx": {
@@ -183,16 +183,16 @@
     ]
   },
   "experience/sculpture.js": {
-    "file": "_next/static/chunks/sculpture-DJnl_vAo.js",
+    "file": "_next/static/chunks/sculpture-HGfRaGMm.js",
     "name": "sculpture",
     "src": "experience/sculpture.js",
     "isDynamicEntry": true,
     "imports": [
-      "_sphere-rotation-B9EBfmSi.js"
+      "_sphere-rotation-P_bV_lAz.js"
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-Bgdf2Ac-.js",
+    "file": "_next/static/chunks/layout-segment-context-Cil1UW6U.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -203,7 +203,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-DXYBcjxz.js",
+    "file": "_next/static/chunks/index-CW--QZMG.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
