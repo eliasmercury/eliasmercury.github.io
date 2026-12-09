@@ -14,19 +14,19 @@
     "file": "_next/static/chunks/install-platform-bTl9bv7c.js",
     "name": "install-platform"
   },
-  "_meal-fallback-layout-DZNs1l0V.js": {
-    "file": "_next/static/chunks/meal-fallback-layout-DZNs1l0V.js",
+  "_meal-fallback-layout-DhM6wQTW.js": {
+    "file": "_next/static/chunks/meal-fallback-layout-DhM6wQTW.js",
     "name": "meal-fallback-layout",
     "imports": [
       "_framework-BgSIrAUN.js"
     ],
     "css": [
-      "_next/static/css/meal-fallback-layout.Cxx01ihb.css"
+      "_next/static/css/meal-fallback-layout.BnVUd52i.css"
     ]
   },
-  "_meal-fallback-layout.Cxx01ihb.css": {
-    "file": "_next/static/css/meal-fallback-layout.Cxx01ihb.css",
-    "src": "_meal-fallback-layout.Cxx01ihb.css"
+  "_meal-fallback-layout.BnVUd52i.css": {
+    "file": "_next/static/css/meal-fallback-layout.BnVUd52i.css",
+    "src": "_meal-fallback-layout.BnVUd52i.css"
   },
   "_meal-pile-CNvgPcrX.js": {
     "file": "_next/static/chunks/meal-pile-CNvgPcrX.js",
@@ -130,7 +130,7 @@
     ]
   },
   "experience/journey.tsx": {
-    "file": "_next/static/chunks/journey-CpktfUr-.js",
+    "file": "_next/static/chunks/journey-Br2WM3xP.js",
     "name": "journey",
     "src": "experience/journey.tsx",
     "isDynamicEntry": true,
@@ -141,22 +141,22 @@
       "_install-platform-bTl9bv7c.js",
       "_version-sLa-dSJ2.js",
       "_meal-shelf-motion-dzxE3SmX.js",
-      "_meal-fallback-layout-DZNs1l0V.js",
+      "_meal-fallback-layout-DhM6wQTW.js",
       "_sphere-rotation-B9EBfmSi.js",
       "_framework-BgSIrAUN.js"
     ],
     "dynamicImports": [
       "experience/sculpture.js",
       "experience/barbell-scene.js",
-      "experience/meal-fallback.tsx",
-      "experience/meal-scene.js"
+      "experience/meal-scene.js",
+      "experience/meal-fallback.tsx"
     ],
     "css": [
-      "_next/static/css/journey.BetG5ibS.css"
+      "_next/static/css/journey.Upn7hTvs.css"
     ]
   },
   "experience/meal-fallback.tsx": {
-    "file": "_next/static/chunks/meal-fallback-DyvENUGR.js",
+    "file": "_next/static/chunks/meal-fallback-Cn2v7-Cm.js",
     "name": "meal-fallback",
     "src": "experience/meal-fallback.tsx",
     "isDynamicEntry": true,
@@ -164,7 +164,7 @@
       "_rolldown-runtime-C60lm6uB.js",
       "_meal-pile-CNvgPcrX.js",
       "_meal-shelf-motion-dzxE3SmX.js",
-      "_meal-fallback-layout-DZNs1l0V.js",
+      "_meal-fallback-layout-DhM6wQTW.js",
       "_framework-BgSIrAUN.js"
     ]
   },
@@ -192,7 +192,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-BkJOJzmn.js",
+    "file": "_next/static/chunks/layout-segment-context-Ds7wtSeJ.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -203,7 +203,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-ByxxalvM.js",
+    "file": "_next/static/chunks/index-DPyUaMWN.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
