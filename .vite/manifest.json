@@ -14,8 +14,8 @@
     "file": "_next/static/chunks/install-platform-DTe8RmKO.js",
     "name": "install-platform"
   },
-  "_meal-loading-plate-BlOqky54.js": {
-    "file": "_next/static/chunks/meal-loading-plate-BlOqky54.js",
+  "_meal-loading-plate-B7_Iw2Rd.js": {
+    "file": "_next/static/chunks/meal-loading-plate-B7_Iw2Rd.js",
     "name": "meal-loading-plate",
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
@@ -137,6 +137,10 @@
       "_framework-BgSIrAUN.js"
     ]
   },
+  "experience/barbell-rack-art.webp": {
+    "file": "_next/static/media/barbell-rack-art.iiaLeCiP.webp",
+    "src": "experience/barbell-rack-art.webp"
+  },
   "experience/barbell-scene.js": {
     "file": "_next/static/chunks/barbell-scene-CA9BScCX.js",
     "name": "barbell-scene",
@@ -149,7 +153,7 @@
     ]
   },
   "experience/journey.tsx": {
-    "file": "_next/static/chunks/journey-j4HEMHDx.js",
+    "file": "_next/static/chunks/journey-DoUtY4nu.js",
     "name": "journey",
     "src": "experience/journey.tsx",
     "isDynamicEntry": true,
@@ -160,7 +164,7 @@
       "_install-platform-DTe8RmKO.js",
       "_version-hNzUOpDX.js",
       "_meal-shelf-motion-Cu2KcpWa.js",
-      "_meal-loading-plate-BlOqky54.js",
+      "_meal-loading-plate-B7_Iw2Rd.js",
       "_orbit-C1FpD6eC.js",
       "_progress-data-DKKwyA5_.js",
       "_sphere-rotation-P_bV_lAz.js",
@@ -175,11 +179,14 @@
       "experience/weight-preview.tsx"
     ],
     "css": [
-      "_next/static/css/journey.BcnwSQU7.css"
+      "_next/static/css/journey.CSvP-tiA.css"
+    ],
+    "assets": [
+      "_next/static/media/barbell-rack-art.iiaLeCiP.webp"
     ]
   },
   "experience/meal-fallback.tsx": {
-    "file": "_next/static/chunks/meal-fallback-DU6ufUR_.js",
+    "file": "_next/static/chunks/meal-fallback-BojjNDHI.js",
     "name": "meal-fallback",
     "src": "experience/meal-fallback.tsx",
     "isDynamicEntry": true,
@@ -187,7 +194,7 @@
       "_rolldown-runtime-C60lm6uB.js",
       "_meal-pile-CswRfCP8.js",
       "_meal-shelf-motion-Cu2KcpWa.js",
-      "_meal-loading-plate-BlOqky54.js",
+      "_meal-loading-plate-B7_Iw2Rd.js",
       "_framework-BgSIrAUN.js"
     ]
   },
@@ -214,7 +221,7 @@
     ]
   },
   "experience/sculpture.js": {
-    "file": "_next/static/chunks/sculpture-oQefXpgk.js",
+    "file": "_next/static/chunks/sculpture-_IoFEkBM.js",
     "name": "sculpture",
     "src": "experience/sculpture.js",
     "isDynamicEntry": true,
@@ -254,7 +261,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-CTgh947Q.js",
+    "file": "_next/static/chunks/layout-segment-context-BM-EQ8TJ.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -265,7 +272,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-BKu3mhOO.js",
+    "file": "_next/static/chunks/index-4bXJpq8e.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
