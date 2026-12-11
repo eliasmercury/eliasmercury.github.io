@@ -1,15 +1,4 @@
 {
-  "D:/Living Motion/website/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-DZcEs5Ui.js",
-    "name": "layout-segment-context",
-    "src": "D:/Living Motion/website/node_modules/vinext/dist/shims/layout-segment-context.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "_rolldown-runtime-C60lm6uB.js",
-      "virtual:vinext-app-browser-entry",
-      "_framework-BgSIrAUN.js"
-    ]
-  },
   "_Plane-D36cbHP2.js": {
     "file": "_next/static/chunks/Plane-D36cbHP2.js",
     "name": "Plane"
@@ -21,23 +10,28 @@
       "_rolldown-runtime-C60lm6uB.js"
     ]
   },
-  "_install-platform-DR3ZQ3Xg.js": {
-    "file": "_next/static/chunks/install-platform-DR3ZQ3Xg.js",
+  "_install-platform-DTe8RmKO.js": {
+    "file": "_next/static/chunks/install-platform-DTe8RmKO.js",
     "name": "install-platform"
   },
-  "_meal-fallback-layout-Cp3QQWSi.js": {
-    "file": "_next/static/chunks/meal-fallback-layout-Cp3QQWSi.js",
-    "name": "meal-fallback-layout",
+  "_meal-loading-plate-BlOqky54.js": {
+    "file": "_next/static/chunks/meal-loading-plate-BlOqky54.js",
+    "name": "meal-loading-plate",
     "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
       "_framework-BgSIrAUN.js"
     ],
     "css": [
-      "_next/static/css/meal-fallback-layout.CWnWtJJn.css"
+      "_next/static/css/meal-loading-plate.BX7wUlbK.css"
+    ],
+    "assets": [
+      "_next/static/media/meal-plate-preview-tall.DC9ZD4Mu.webp",
+      "_next/static/media/meal-plate-preview-wide.BfJF6_JC.webp"
     ]
   },
-  "_meal-fallback-layout.CWnWtJJn.css": {
-    "file": "_next/static/css/meal-fallback-layout.CWnWtJJn.css",
-    "src": "_meal-fallback-layout.CWnWtJJn.css"
+  "_meal-loading-plate.BX7wUlbK.css": {
+    "file": "_next/static/css/meal-loading-plate.BX7wUlbK.css",
+    "src": "_meal-loading-plate.BX7wUlbK.css"
   },
   "_meal-pile-CswRfCP8.js": {
     "file": "_next/static/chunks/meal-pile-CswRfCP8.js",
@@ -51,11 +45,11 @@
     "file": "_next/static/chunks/meal-shelf-motion-Cu2KcpWa.js",
     "name": "meal-shelf-motion"
   },
-  "_orbit-BObNb0jp.js": {
-    "file": "_next/static/chunks/orbit-BObNb0jp.js",
+  "_orbit-C1FpD6eC.js": {
+    "file": "_next/static/chunks/orbit-C1FpD6eC.js",
     "name": "orbit",
     "imports": [
-      "_install-platform-DR3ZQ3Xg.js"
+      "_install-platform-DTe8RmKO.js"
     ]
   },
   "_progress-data-DKKwyA5_.js": {
@@ -81,12 +75,12 @@
     "file": "_next/static/chunks/studio-framing-DuFaYHAK.js",
     "name": "studio-framing"
   },
-  "_support-shell-CeTBtv93.js": {
-    "file": "_next/static/chunks/support-shell-CeTBtv93.js",
+  "_support-shell-CmrMh1XN.js": {
+    "file": "_next/static/chunks/support-shell-CmrMh1XN.js",
     "name": "support-shell",
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-hzxJdfYM.js",
+      "_version-hNzUOpDX.js",
       "_framework-BgSIrAUN.js"
     ],
     "css": [
@@ -97,46 +91,49 @@
     "file": "_next/static/css/support-shell.CJHqzAdG.css",
     "src": "_support-shell.CJHqzAdG.css"
   },
-  "_version-hzxJdfYM.js": {
-    "file": "_next/static/chunks/version-hzxJdfYM.js",
+  "_version-hNzUOpDX.js": {
+    "file": "_next/static/chunks/version-hNzUOpDX.js",
     "name": "version",
     "imports": [
       "_framework-BgSIrAUN.js"
     ]
   },
   "app/download/page.tsx": {
-    "file": "_next/static/chunks/page-CykuUOwD.js",
+    "file": "_next/static/chunks/page-7uOeLIfv.js",
     "name": "page",
     "src": "app/download/page.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_install-platform-DR3ZQ3Xg.js",
-      "_version-hzxJdfYM.js",
-      "_support-shell-CeTBtv93.js",
+      "_install-platform-DTe8RmKO.js",
+      "_version-hNzUOpDX.js",
+      "_support-shell-CmrMh1XN.js",
       "_framework-BgSIrAUN.js"
+    ],
+    "css": [
+      "_next/static/css/page.UqaRLnFz.css"
     ]
   },
   "app/legal-shell.tsx": {
-    "file": "_next/static/chunks/legal-shell-DkUVgwqH.js",
+    "file": "_next/static/chunks/legal-shell-cSPgSpsz.js",
     "name": "legal-shell",
     "src": "app/legal-shell.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_version-hzxJdfYM.js",
-      "_support-shell-CeTBtv93.js",
+      "_version-hNzUOpDX.js",
+      "_support-shell-CmrMh1XN.js",
       "_framework-BgSIrAUN.js"
     ]
   },
   "app/not-found.tsx": {
-    "file": "_next/static/chunks/not-found-C65GN3OS.js",
+    "file": "_next/static/chunks/not-found-WKWV-G_c.js",
     "name": "not-found",
     "src": "app/not-found.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-hzxJdfYM.js",
-      "_support-shell-CeTBtv93.js",
+      "_version-hNzUOpDX.js",
+      "_support-shell-CmrMh1XN.js",
       "_framework-BgSIrAUN.js"
     ]
   },
@@ -152,7 +149,7 @@
     ]
   },
   "experience/journey.tsx": {
-    "file": "_next/static/chunks/journey-tvrOzJLZ.js",
+    "file": "_next/static/chunks/journey-j4HEMHDx.js",
     "name": "journey",
     "src": "experience/journey.tsx",
     "isDynamicEntry": true,
@@ -160,11 +157,11 @@
       "_rolldown-runtime-C60lm6uB.js",
       "virtual:vinext-app-browser-entry",
       "_studio-framing-DuFaYHAK.js",
-      "_install-platform-DR3ZQ3Xg.js",
-      "_version-hzxJdfYM.js",
+      "_install-platform-DTe8RmKO.js",
+      "_version-hNzUOpDX.js",
       "_meal-shelf-motion-Cu2KcpWa.js",
-      "_meal-fallback-layout-Cp3QQWSi.js",
-      "_orbit-BObNb0jp.js",
+      "_meal-loading-plate-BlOqky54.js",
+      "_orbit-C1FpD6eC.js",
       "_progress-data-DKKwyA5_.js",
       "_sphere-rotation-P_bV_lAz.js",
       "_framework-BgSIrAUN.js"
@@ -178,11 +175,11 @@
       "experience/weight-preview.tsx"
     ],
     "css": [
-      "_next/static/css/journey.B6Vz5_gi.css"
+      "_next/static/css/journey.BcnwSQU7.css"
     ]
   },
   "experience/meal-fallback.tsx": {
-    "file": "_next/static/chunks/meal-fallback-Doz1nJyt.js",
+    "file": "_next/static/chunks/meal-fallback-DU6ufUR_.js",
     "name": "meal-fallback",
     "src": "experience/meal-fallback.tsx",
     "isDynamicEntry": true,
@@ -190,18 +187,26 @@
       "_rolldown-runtime-C60lm6uB.js",
       "_meal-pile-CswRfCP8.js",
       "_meal-shelf-motion-Cu2KcpWa.js",
-      "_meal-fallback-layout-Cp3QQWSi.js",
+      "_meal-loading-plate-BlOqky54.js",
       "_framework-BgSIrAUN.js"
     ]
   },
+  "experience/meal-plate-preview-tall.webp": {
+    "file": "_next/static/media/meal-plate-preview-tall.DC9ZD4Mu.webp",
+    "src": "experience/meal-plate-preview-tall.webp"
+  },
+  "experience/meal-plate-preview-wide.webp": {
+    "file": "_next/static/media/meal-plate-preview-wide.BfJF6_JC.webp",
+    "src": "experience/meal-plate-preview-wide.webp"
+  },
   "experience/meal-scene.js": {
-    "file": "_next/static/chunks/meal-scene-BSQafACM.js",
+    "file": "_next/static/chunks/meal-scene-C4PMfmsv.js",
     "name": "meal-scene",
     "src": "experience/meal-scene.js",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-hzxJdfYM.js",
+      "_version-hNzUOpDX.js",
       "_meal-pile-CswRfCP8.js",
       "_meal-shelf-motion-Cu2KcpWa.js",
       "_studio-environment-BcWA5TWV.js",
@@ -218,15 +223,15 @@
     ]
   },
   "experience/viewer.tsx": {
-    "file": "_next/static/chunks/viewer-1KX3KQIs.js",
+    "file": "_next/static/chunks/viewer-B-umDhur.js",
     "name": "viewer",
     "src": "experience/viewer.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_install-platform-DR3ZQ3Xg.js",
-      "_version-hzxJdfYM.js",
-      "_orbit-BObNb0jp.js",
+      "_install-platform-DTe8RmKO.js",
+      "_version-hNzUOpDX.js",
+      "_orbit-C1FpD6eC.js",
       "_framework-BgSIrAUN.js"
     ],
     "css": [
@@ -234,13 +239,13 @@
     ]
   },
   "experience/weight-preview.tsx": {
-    "file": "_next/static/chunks/weight-preview-B03udiW4.js",
+    "file": "_next/static/chunks/weight-preview-iWWoglYb.js",
     "name": "weight-preview",
     "src": "experience/weight-preview.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_version-hzxJdfYM.js",
+      "_version-hNzUOpDX.js",
       "_progress-data-DKKwyA5_.js",
       "_framework-BgSIrAUN.js"
     ],
@@ -248,8 +253,19 @@
       "_next/static/css/weight-preview.Ci741-Pw.css"
     ]
   },
+  "node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "_next/static/chunks/layout-segment-context-CTgh947Q.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C60lm6uB.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-BgSIrAUN.js"
+    ]
+  },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-s5HfhGQL.js",
+    "file": "_next/static/chunks/index-BKu3mhOO.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -258,9 +274,9 @@
       "_framework-BgSIrAUN.js"
     ],
     "dynamicImports": [
-      "experience/journey.tsx",
-      "D:/Living Motion/website/node_modules/vinext/dist/shims/layout-segment-context.js",
       "virtual:vinext-app-browser-entry",
+      "node_modules/vinext/dist/shims/layout-segment-context.js",
+      "experience/journey.tsx",
       "app/download/page.tsx",
       "app/not-found.tsx",
       "app/legal-shell.tsx"
